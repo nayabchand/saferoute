@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SafeRoute Color System -->
+    <color name="primary_blue">#1E3A8A</color>
+    <color name="primary_dark_blue">#1E40AF</color>
+    <color name="secondary_teal">#14B8A6</color>
+
+    <!-- Already existing colors -->
+    <color name="primary">#1E3A8A</color>
+    <color name="primary_hover">#1E40AF</color>
+    <color name="primary_light">#3B82F6</color>
+    <color name="primary_container">#DBEAFE</color>
+
+    <color name="secondary">#14B8A6</color>
+    <color name="secondary_hover">#0D9488</color>
+    <color name="secondary_container">#CCFBF1</color>
+
+    <color name="alert">#DC2626</color>
+    <color name="alert_light">#EF4444</color>
+    <color name="alert_container">#FEE2E2</color>
+
+    <color name="success">#16A34A</color>
+    <color name="success_light">#22C55E</color>
+    <color name="success_container">#DCFCE7</color>
+    <color name="white_transparent">#80FFFFFF</color>
+    <!-- Surface colors -->
+    <color name="surface">#F8FAFC</color>
+    <color name="surface_variant">#E2E8F0</color>
+    <color name="on_surface">#0F172A</color>
+    <color name="on_surface_variant">#64748B</color>
+    <color name="background_color">#F8FAFC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="logout_button_color">#EF4444</color>
+    <!-- Text colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_hint">#64748B</color>
+    <color name="text_secondary">#475569</color>
+
+    <color name="emergency_red">#DC2626</color>
+    <color name="dot_active">#1E3A8A</color>
+    <color name="dot_inactive">#E5E5EA</color>
+    <!-- Divider colors -->
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Basic colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="background_grey">#F8FAFC</color>
+    <color name="dark_blue">#1E3A8A</color>
+    <color name="text_grey">#64748B</color>
+    <color name="red">#DC2626</color>
+    <color name="teal">#14B8A6</color>
+    <color name="text_light_grey">#94A3B8</color>
+    <color name="text_dark_grey">#475569</color>
+    <color name="safety_tip_bg">#DBEAFE</color>
+
+    <color name="success_bg">#DCFCE7</color>
+    <color name="teal_bg">#CCFBF1</color>
+
+    <color name="safe_on_surface">#0F172A</color>
+    <color name="gray_400">#94A3B8</color>
+    <color name="safe_primary">#1E3A8A</color>
+    <color name="safe_success_light">#D1FAE5</color>
+    <color name="safe_success">#16A34A</color>
+    <!-- Add these lines to your existing colors.xml -->
+    <color name="late_200">#CBD5E1</color>
+
+    <color name="safe_primary_dark">#1E40AF</color>
+    <color name="safe_alert">#DC2626</color>
+    <color name="safe_alert_light">#FEE2E2</color>
+    <color name="safe_surface_variant">#E2E8F0</color>
+    <color name="safe_warning_light">#FEF3C7</color>
+    <color name="safe_warning_dark">#B45309</color>
+    <color name="blue_200">#93C5FD</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_300">#D1D5DB</color>
+
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_600">#4B5563</color>
+
+    <!-- SafeRoute Colors -->
+
+    <color name="safe_primary_light">#3B82F6</color>
+
+    <color name="safe_secondary">#14B8A6</color>
+    <color name="safe_primary_gradient">#3B82F6</color>
+    <color name="safe_warning">#F59E0B</color>
+
+
+    <!-- Gradients -->
+    <color name="safe_primary_gradient_start">#3B82F6</color>
+    <color name="safe_primary_gradient_end">#1E3A8A</color>
+
+    <!-- Basic Colors -->
+
+    <color name="gray_light">#F3F4F6</color>
+    <color name="gray_dark">#6B7280</color>
+
+    <color name="blue_100">#DBEAFE</color>
+
+
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Simple dot pattern using small circles -->
+    <!-- Row 1 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,20 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,20 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M100,20 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M140,20 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M180,20 h3 v3 h-3 z" android:fillType="evenOdd"/>
+
+    <!-- Row 2 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,60 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,60 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M100,60 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M140,60 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M180,60 h3 v3 h-3 z" android:fillType="evenOdd"/>
+
+    <!-- Row 3 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,100 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,100 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M100,100 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M140,100 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M180,100 h3 v3 h-3 z" android:fillType="evenOdd"/>
+
+    <!-- Row 4 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,140 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,140 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M100,140 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M140,140 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M180,140 h3 v3 h-3 z" android:fillType="evenOdd"/>
+
+    <!-- Row 5 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,180 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,180 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M100,180 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M140,180 h3 v3 h-3 z" android:fillType="evenOdd"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M180,180 h3 v3 h-3 z" android:fillType="evenOdd"/>
+</vector>
