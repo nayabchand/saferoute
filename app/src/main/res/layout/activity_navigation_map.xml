@@ -130,6 +130,7 @@
         android:layout_below="@id/header"
         android:layout_above="@+id/bottomPanel" />
 
+
     <!-- Current Position Indicator -->
     <RelativeLayout
         android:id="@+id/currentPositionIndicator"

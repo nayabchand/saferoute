@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.saferoute.app2025"
+    namespace = "com.nayab.saferoute"
     compileSdk = 36
     configurations.all {
         resolutionStrategy {
@@ -19,7 +19,7 @@ android {
         }
     }
     defaultConfig {
-        applicationId = "com.saferoute.app2025"
+        applicationId = "com.nayab.saferoute"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -122,7 +122,8 @@ dependencies {
         exclude(group = "com.j256.ormlite", module = "ormlite-android")
         exclude(group = "com.j256.ormlite", module = "ormlite-core")
     }
-
+//adding preference line
+    implementation ("androidx.preference:preference:1.2.1")
     // GPX
     implementation("com.github.ticofab:android-gpx-parser:2.0.0")
 

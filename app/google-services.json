@@ -1,73 +1,26 @@
 {
   "project_info": {
-    "project_number": "313997982016",
-    "project_id": "saferoute-1e6a7",
-    "storage_bucket": "saferoute-1e6a7.firebasestorage.app"
+    "project_number": "2101069376",
+    "project_id": "saferoute-c4a81",
+    "storage_bucket": "saferoute-c4a81.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:313997982016:android:4cacf4a2500fda2faa62a5",
+        "mobilesdk_app_id": "1:2101069376:android:183ed1a6b1cc85764501a5",
         "android_client_info": {
-          "package_name": "com.saferoute.app2025"
+          "package_name": "com.nayab.saferoute"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "313997982016-fn2qqffrh9h84pslqjleqanlpvt2o8e4.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.saferoute.app2025",
-            "certificate_hash": "4c8c5808343a43c5c456aeda28bace9a2a850430"
-          }
-        },
-        {
-          "client_id": "313997982016-bvapppk9b5krpd4bou6nknddpli4j3g9.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAaB454fkK5gu5XVpsPN5dFbpH0TXN84q8"
+          "current_key": "AIzaSyB30RHXgPQcjJPgOfPkRtluvaTjAVXdHHQ"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "313997982016-bvapppk9b5krpd4bou6nknddpli4j3g9.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:313997982016:android:43dbb8b5d1938c0faa62a5",
-        "android_client_info": {
-          "package_name": "com.saferoute.app2025"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "313997982016-bvapppk9b5krpd4bou6nknddpli4j3g9.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "AIzaSyAaB454fkK5gu5XVpsPN5dFbpH0TXN84q8"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "313997982016-bvapppk9b5krpd4bou6nknddpli4j3g9.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }

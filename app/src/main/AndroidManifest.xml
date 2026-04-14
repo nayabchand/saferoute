@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.saferoute.app2025">
+    package="com.nayab.saferoute">
 
     <!-- Add OpenStreetMap permissions -->
     <uses-permission android:name="android.permission.CAMERA" />
@@ -42,7 +42,7 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/icon"
         android:label="@string/app_name"
         android:theme="@style/Theme.SafeRoute"
     tools:replace="android:allowBackup"
@@ -53,7 +53,7 @@
             android:value="@integer/google_play_services_version" />
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="com.saferoute.app2025.fileprovider"
+            android:authorities="com.nayab.saferoute.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
@@ -70,7 +70,7 @@
 
     <!-- MainActivity is the launcher -->
     <activity
-        android:name=".MainActivity"
+        android:name="com.nayab.saferoute.MainActivity"
         android:exported="true"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute">  <!-- ADDED THEME HERE -->
@@ -81,62 +81,62 @@
     </activity>
 
     <!-- Other activities -->
-    <activity android:name=".LoginActivity"
+    <activity android:name="com.nayab.saferoute.LoginActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- CHANGED -->
 
-    <activity android:name=".SignUpActivity"
+    <activity android:name="com.nayab.saferoute.SignUpActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- CHANGED -->
 
-    <activity android:name=".OnboardingActivity"
+    <activity android:name="com.nayab.saferoute.OnboardingActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- CHANGED -->
 
-    <activity android:name=".DashboardActivity"
+    <activity android:name="com.nayab.saferoute.DashboardActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
     <!-- New activities for dashboard -->
-    <activity android:name=".SafetyMapActivity"
+    <activity android:name="com.nayab.saferoute.SafetyMapActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".SafeWalkActivity"
+    <activity android:name="com.nayab.saferoute.SafeWalkActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".ReportIncidentActivity"
+    <activity android:name="com.nayab.saferoute.ReportIncidentActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".NavigationMapActivity"
+    <activity android:name="com.nayab.saferoute.NavigationMapActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".NotificationsActivity"
+    <activity android:name="com.nayab.saferoute.NotificationsActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".ProfileActivity"
+    <activity android:name="com.nayab.saferoute.ProfileActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".ActivityHistoryActivity"
+    <activity android:name="com.nayab.saferoute.ActivityHistoryActivity"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"/>  <!-- ADDED THEME -->
 
-    <activity android:name=".EmergencyContact"
+    <activity android:name="com.nayab.saferoute.EmergencyContact"
         android:screenOrientation="portrait"
         android:theme="@style/Theme.SafeRoute"
         tools:ignore="Instantiatable" />  <!-- ADDED THEME -->
 
         <activity
-            android:name=".SOSEmergencyActivity"
+            android:name="com.nayab.saferoute.SOSEmergencyActivity"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 
         <activity
-            android:name=".DestinationSearchActivity"
+            android:name="com.nayab.saferoute.DestinationSearchActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar"
             android:windowSoftInputMode="adjustResize" />

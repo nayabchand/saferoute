@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.saferoute.app2025"
+    namespace = "com.nayab.saferoute"
     compileSdk = 36
     configurations.all {
         resolutionStrategy {
